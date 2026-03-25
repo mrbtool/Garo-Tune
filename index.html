@@ -403,8 +403,10 @@
                 // We've used the prompt, and can't use it again, discard it
                 deferredPrompt = null;
             } else {
-                // If the prompt is not available (e.g., iOS Safari or already installed),
-                // silently redirect the user directly to the app instead of showing an alert.
+                // Fallback for iOS (Safari) or if the app is already installed
+                alert("To install GaroTune:\n\n📱 Android (Chrome): Tap the 3-dots menu (⋮) and select 'Install app' or 'Add to Home screen'.\n\n🍏 iPhone (Safari): Tap the Share button and select 'Add to Home Screen'.\n\nOr you can just visit garotune.blogspot.com directly!");
+                
+                // Optionally redirect the user to the actual app site if they aren't already there
                 window.location.href = "https://garotune.blogspot.com/";
             }
         }
