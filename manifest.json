@@ -1,0 +1,17 @@
+{
+  "name": "GaroTune - Garo Music Hub",
+  "short_name": "GaroTune",
+  "description": "Listen to the best Garo A·chik songs on GaroTune!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#e50914",
+  "icons":[
+    {
+      "src": "https://blogger.googleusercontent.com/img/a/AVvXsEhJO9BzyxEd73mKjaIN94YQzxrpx10qa4VLfZIFxEGr_KIL3BmBCjdeakcKQPYcJFkrKgHXWRWIEozaTnTYaAeTMQaHIPHWdmQCGM2sPazWZHB77wwInww1Ygms1tELMMVqkzIURrNlaLQmXVl6kvYxhGpTDRGHEzCNE4H0X-faxn-2qJNvVM83rlU9ihkP",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
